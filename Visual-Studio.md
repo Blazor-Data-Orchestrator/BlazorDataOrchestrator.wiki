@@ -86,7 +86,6 @@ The AI Chat feature requires the **GitHub Copilot CLI** to be installed and auth
    copilot --version
    ```
 3. **Authenticate** — Sign in using one of these methods:
-  - Set the `GITHUB_TOKEN` environment variable
 
   - `gh auth login` (if GitHub CLI is installed)
 
