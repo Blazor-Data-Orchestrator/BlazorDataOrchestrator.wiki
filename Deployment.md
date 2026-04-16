@@ -98,7 +98,7 @@ If you prefer more control, you can run each step separately:
    azd auth login
    ```
 
-3. **Initialize** (first time only)
+3. **Initialize** (first time only - run from the AppHost folder)
 
    ```bash
    azd init
@@ -167,7 +167,7 @@ You can scale agents horizontally by deploying multiple replicas or multiple Con
 
 ### Upgrade
 
-After initial deployment, you can upgrade easily using *Visual Studio* by righ-clicking on the `AppHost` project and selecting publish and following the wizard.
+After initial deployment, you can upgrade easily using *Visual Studio* by right-clicking on the `AppHost` project and selecting publish and following the wizard.
 
 ![alt text](images/upgrade-using-azure.png)
 ---
