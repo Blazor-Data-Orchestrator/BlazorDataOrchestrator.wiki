@@ -84,7 +84,7 @@ No manual infrastructure setup is required. The Aspire AppHost defines the entir
 
 ### Step-by-Step Deployment
 
-If you prefer more control, you can run each step separately:
+If you prefer more control, you can run each step separately (run from the `AppHost` folder):
 
 1. **Install Azure Developer CLI**
 
@@ -98,7 +98,7 @@ If you prefer more control, you can run each step separately:
    azd auth login
    ```
 
-3. **Initialize** (first time only - run from the AppHost folder)
+3. **Initialize** (first time only)
 
    ```bash
    azd init
