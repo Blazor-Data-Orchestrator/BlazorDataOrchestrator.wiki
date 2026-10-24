@@ -1,4 +1,4 @@
-<img width="426" height="176" alt="BlazorDataOrchestratorLogo" src="https://github.com/user-attachments/assets/9df86186-193a-4a48-a2ba-e751abbf21eb" />
+<img width="691" height="276" alt="image" src="https://github.com/user-attachments/assets/6c7cca52-bc6f-422a-ac35-460b99ce9b8d" />
 
 # Blazor Data Orchestrator
 
